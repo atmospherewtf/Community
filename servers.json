@@ -132,9 +132,9 @@
         "antiVpn": false
     },
     {
-        "name": "NoRules",
-        "ips": ["noruleshvh.net"],
-        "anticheat": "Old NoCheatPlus",
+        "name": "CubeHvH",
+        "ips": ["noruleshvh.net", "cubehvh.net"],
+        "anticheat": "Old NoCheatPlus + Sentinel",
         "ipBans": false,
         "gridBan": false,
         "antiVpn": false
